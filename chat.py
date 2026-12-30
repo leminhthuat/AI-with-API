@@ -127,7 +127,7 @@ def main() -> int:
     ensure_utf8_io()
     load_dotenv(ENV_PATH)
 
-    parser = argparse.ArgumentParser(description="AI Chat trực tiếp trên terminal (OpenAI-compatible).")
+    parser = argparse.ArgumentParser(description="AI-with-API trên terminal (OpenAI-compatible).")
     parser.add_argument(
         "--base-url",
         default=os.environ.get("AI_BASE_URL", DEFAULT_BASE_URL),
@@ -170,7 +170,7 @@ def main() -> int:
     if args.system:
         messages.append({"role": "system", "content": args.system})
 
-    print(f"AI Chat (Terminal) | endpoint={base_url} | model={model}")
+    print(f"AI-with-API (Terminal) | endpoint={base_url} | model={model}")
     print("Lệnh nhanh: /clear (xóa lịch sử) | /model <id> | /reasoning | /exit")
     print("-" * 60)
 

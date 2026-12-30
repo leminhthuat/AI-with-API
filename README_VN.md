@@ -1,4 +1,4 @@
-# AI Chat
+# AI-with-API
 
 Ứng dụng chat AI & Coding Agent gọn nhẹ, giao diện tối hiện đại theo phong cách Antigravity, hỗ trợ song ngữ **Tiếng Việt / English**, tương thích mọi nền tảng OpenAI-compatible và có thể cài thêm thư viện ngoài.
 
@@ -6,8 +6,9 @@
 
 Tải bộ cài mới nhất tại [GitHub Releases](https://github.com/leminhthuat/AI-with-API/releases/latest):
 
-- **Windows 10/11 (64-bit):** tải `AIchat.exe`, sau đó mở file để sử dụng. Đây là bản độc lập, không cần cài Python.
-- **Ubuntu (64-bit):** tải file `.deb`, mở bằng App Center/Software Install để cài. Sau khi cài, mở **AI Chat** từ menu ứng dụng. Gói sẽ cài các phụ thuộc Python và Tkinter cần thiết; ứng dụng chạy `gui.py` và lưu dữ liệu trong `~/.local/share/aichat`.
+- **Windows 10/11 (64-bit):** tải `AI-with-API.exe`, sau đó mở file để sử dụng. Đây là bản độc lập, không cần cài Python.
+- **Ubuntu (64-bit):** tải file `.deb`, mở bằng App Center/Software Install để cài. Sau khi cài, mở **AI-with-API** từ menu ứng dụng. Gói sẽ cài các phụ thuộc Python và Tkinter cần thiết; ứng dụng chạy `gui.py` và lưu dữ liệu trong `~/.local/share/aichat`.
+- Xem [README.MD](README.MD) để biết hướng dẫn cài đặt và sử dụng; xem [README_EN.md](README_EN.md) để đọc tài liệu tiếng Anh.
 
 ## Giấy phép và mục đích sử dụng
 
@@ -15,7 +16,7 @@ Tải bộ cài mới nhất tại [GitHub Releases](https://github.com/leminhth
 
 ## Chạy trực tiếp (Windows)
 
-Nhấp đúp vào `dist\AIchat.exe` (bản đóng gói độc lập) hoặc `AIChat.bat`.
+Nhấp đúp vào `dist\AI-with-API.exe` (bản đóng gói độc lập) hoặc `AI-with-API.bat`.
 
 ## Tính năng chính
 

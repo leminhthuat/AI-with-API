@@ -1,4 +1,4 @@
-# AI Chat
+# AI-with-API
 
 A lightweight AI chat & Coding Agent desktop app featuring a modern Antigravity-inspired dark UI, **Vietnamese / English** bilingual switching, full compatibility with any OpenAI-compatible API, and zero external dependencies.
 
@@ -6,8 +6,9 @@ A lightweight AI chat & Coding Agent desktop app featuring a modern Antigravity-
 
 Download the latest builds from [GitHub Releases](https://github.com/leminhthuat/AI-with-API/releases/latest):
 
-- **Windows 10/11 (64-bit):** download and run `AIchat.exe`. It is standalone and does not require Python.
-- **Ubuntu (64-bit):** download the `.deb` file and open it with App Center/Software Install. Then launch **AI Chat** from the applications menu. The package installs the required Python and Tkinter dependencies, runs `gui.py`, and stores app data in `~/.local/share/aichat`.
+- **Windows 10/11 (64-bit):** download and run `AI-with-API.exe`. It is standalone and does not require Python.
+- **Ubuntu (64-bit):** download the `.deb` file and open it with App Center/Software Install. Then launch **AI-with-API** from the applications menu. The package installs the required Python and Tkinter dependencies, runs `gui.py`, and stores app data in `~/.local/share/aichat`.
+- See [README.MD](README.MD) for installation and usage, and [README_VN.md](README_VN.md) for Vietnamese documentation.
 
 ## License and Intended Use
 
@@ -15,7 +16,7 @@ This application is intended only for personal use, research, and education, and
 
 ## Run Directly (Windows)
 
-Double-click `dist\AIchat.exe` (standalone executable) or `AIChat.bat`.
+Double-click `dist\AI-with-API.exe` (standalone executable) or `AI-with-API.bat`.
 
 ## Key Features
 
@@ -63,4 +64,4 @@ Double-click `dist\AIchat.exe` (standalone executable) or `AIChat.bat`.
 python chat.py
 ```
 
-Vietnamese documentation: [README.md](README.md)
+Vietnamese documentation: [README_VN.md](README_VN.md)

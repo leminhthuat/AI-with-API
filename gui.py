@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AI Chat — Desktop chat & Agent GUI with EN/VI, multi-API, Team, Rules, and Skills/Plugins."""
+"""AI-with-API — Desktop chat & Agent GUI with EN/VI, multi-API, Team, Rules, and Skills/Plugins."""
 
 import base64
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -265,7 +265,7 @@ def _extract_http_error(err: urllib.error.HTTPError) -> str:
     return f"HTTP {err.code}: {body[:1200]}"
 
 
-class AIChatApp:
+class AIWithAPIApp:
     def __init__(self, root: tk.Tk) -> None:
         self.root = root
         self.settings: dict = load_settings()
@@ -4168,7 +4168,7 @@ class AIChatApp:
 def main() -> None:
     enable_dpi_awareness()
     root = tk.Tk()
-    AIChatApp(root)
+    AIWithAPIApp(root)
     root.mainloop()
 
 

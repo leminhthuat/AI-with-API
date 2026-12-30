@@ -21,8 +21,8 @@ Section: net
 Priority: optional
 Architecture: $ARCH
 Depends: python3, python3-tk
-Maintainer: AI Chat
-Description: AI Chat desktop application
+Maintainer: AI-with-API
+Description: AI-with-API desktop application
  A bilingual AI chat and coding assistant desktop application.
 EOF
 
@@ -36,7 +36,9 @@ install -m 0644 "$ROOT_DIR/LICENSE" \
   "$PACKAGE_DIR/usr/share/doc/aichat/LICENSE"
 install -m 0644 "$ROOT_DIR/THIRD_PARTY_NOTICES.md" \
   "$PACKAGE_DIR/usr/share/doc/aichat/THIRD_PARTY_NOTICES.md"
+install -m 0644 "$ROOT_DIR/README.MD" "$ROOT_DIR/README_VN.md" \
+  "$ROOT_DIR/README_EN.md" "$PACKAGE_DIR/usr/share/doc/aichat/"
 
 mkdir -p "$OUTPUT_DIR"
 dpkg-deb --build --root-owner-group "$PACKAGE_DIR" \
-  "$OUTPUT_DIR/aichat_${VERSION}_${ARCH}.deb"
+  "$OUTPUT_DIR/ai-with-api_${VERSION}_${ARCH}.deb"

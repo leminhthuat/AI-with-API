@@ -1,4 +1,4 @@
-name: Build installers
+name: Build AI-with-API installers
 
 on:
   workflow_dispatch:
@@ -20,20 +20,23 @@ jobs:
       - name: Build standalone Windows app
         run: |
           python -m pip install pyinstaller
-          python -m PyInstaller --clean --noconfirm --onefile --windowed --name AIchat `
+          python -m PyInstaller --clean --noconfirm --onefile --windowed --name AI-with-API `
             --hidden-import i18n `
             --hidden-import agent_engine `
             --hidden-import extensions_manager `
             --hidden-import accounts_manager `
             gui.py
-          Copy-Item LICENSE, THIRD_PARTY_NOTICES.md -Destination dist
+          Copy-Item LICENSE, THIRD_PARTY_NOTICES.md, README.MD, README_VN.md, README_EN.md -Destination dist
       - uses: actions/upload-artifact@v4
         with:
-          name: AIChat-Windows-x64
+          name: AI-with-API-Windows-x64
           path: |
-            dist/AIchat.exe
+            dist/AI-with-API.exe
             dist/LICENSE
             dist/THIRD_PARTY_NOTICES.md
+            dist/README.MD
+            dist/README_VN.md
+            dist/README_EN.md
           if-no-files-found: error
 
   ubuntu:
@@ -50,7 +53,7 @@ jobs:
           bash packaging/build_deb.sh "$version"
       - uses: actions/upload-artifact@v4
         with:
-          name: AIChat-Ubuntu-amd64
+          name: AI-with-API-Ubuntu-amd64
           path: dist/*.deb
           if-no-files-found: error
 
@@ -63,9 +66,10 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with:
-          pattern: AIChat-*
+          pattern: AI-with-API-*
           path: release-assets
           merge-multiple: true
       - uses: softprops/action-gh-release@v2
         with:
+          body_path: release-assets/README.MD
           files: release-assets/*

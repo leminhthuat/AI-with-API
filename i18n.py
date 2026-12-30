@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Bilingual UI strings (Vietnamese / English) for AI Chat."""
+"""Bilingual UI strings (Vietnamese / English) for AI-with-API."""
 
 TRANSLATIONS: dict[str, dict[str, str]] = {
     "vi": {
-        "app_title": "AI Chat",
+        "app_title": "AI-with-API",
         "new_chat": "+  Cuộc trò chuyện mới",
         "history_header": "LỊCH SỬ TRÒ CHUYỆN",
         "new_chat_title": "Cuộc trò chuyện mới",
@@ -109,7 +109,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
             "Quy tắc đang bật: {rules}  •  Skills/Plugins đang bật: {exts}"
         ),
         # Settings dialog
-        "settings_title": "Quản lý API — AI Chat",
+        "settings_title": "Quản lý API — AI-with-API",
         "settings_header": "⚙  Quản lý nhiều API (OpenAI-compatible)",
         "settings_sub": "Thêm nhiều API từ các nền tảng khác nhau để đổi nhanh hoặc phối hợp Leader + Helper.",
         "settings_name": "Tên hiển thị",
@@ -153,7 +153,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "tool_ok": "OK",
         "tool_summary_label": "Tham số: {args}\n\nKết quả:\n{res}",
         # Rules dialog
-        "rules_title": "Quản lý Quy tắc (Rules) — AI Chat",
+        "rules_title": "Quản lý Quy tắc (Rules) — AI-with-API",
         "rules_header": "📜  Quy tắc làm việc (System Rules)",
         "rules_sub": "Các quy tắc đang bật sẽ tự động được áp dụng cho Chat, Leader, Helper và Agent.",
         "rules_name": "Tên quy tắc",
@@ -166,7 +166,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "rules_imported": "Đã nhập quy tắc từ file: {name}",
         "rules_pick_file": "Chọn file quy tắc (.md, .txt)",
         # Extensions / Skills & Plugins dialog
-        "ext_title": "Skills, Plugins & Extensions — AI Chat",
+        "ext_title": "Skills, Plugins & Extensions — AI-with-API",
         "ext_header": "🧩  Thư viện Skills, Plugins & Extensions",
         "ext_sub": (
             "Thêm từ Gemini, Claude, OpenAI (Codex), Cursor, URL hoặc đồng bộ trực tiếp từ Antigravity trên PC."
@@ -180,7 +180,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "ext_add_url": "+ Từ URL (GitHub)",
         "ext_update_item": "↻ Cập nhật mục này",
         "ext_push_ag": "↗ Đẩy vào Antigravity",
-        "ext_enabled": "Kích hoạt (áp dụng vào AI Chat / Agent)",
+        "ext_enabled": "Kích hoạt (áp dụng vào AI-with-API / Agent)",
         "ext_name": "Tên",
         "ext_kind": "Loại",
         "ext_source": "Nguồn",
@@ -224,7 +224,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "ext_bulk_activated": "Đã bật {n} mục đang hiển thị.",
         "ext_bulk_deactivated": "Đã tắt {n} mục đang hiển thị.",
         # AI Accounts dialog
-        "acc_title": "Tài khoản AI (Không cần API) — AI Chat",
+        "acc_title": "Tài khoản AI (Không cần API) — AI-with-API",
         "acc_header": "🔑  Đăng nhập tài khoản AI (khi chưa có API Key)",
         "acc_sub": (
             "Mở trực tiếp trang đăng nhập chính thức của từng nền tảng AI trong cửa sổ ứng dụng riêng "
@@ -250,7 +250,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "acc_btn_done": "Xong",
     },
     "en": {
-        "app_title": "AI Chat",
+        "app_title": "AI-with-API",
         "new_chat": "+  New chat",
         "history_header": "CONVERSATIONS",
         "new_chat_title": "New conversation",
@@ -356,7 +356,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
             "Enabled rules: {rules}  •  Enabled skills/plugins: {exts}"
         ),
         # Settings dialog
-        "settings_title": "API Manager — AI Chat",
+        "settings_title": "API Manager — AI-with-API",
         "settings_header": "⚙  Manage Multiple APIs (OpenAI-compatible)",
         "settings_sub": "Add multiple APIs from different providers to switch quickly or pair in Leader + Helper.",
         "settings_name": "Display name",
@@ -400,7 +400,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "tool_ok": "OK",
         "tool_summary_label": "Args: {args}\n\nResult:\n{res}",
         # Rules dialog
-        "rules_title": "Rules Manager — AI Chat",
+        "rules_title": "Rules Manager — AI-with-API",
         "rules_header": "📜  System Rules",
         "rules_sub": "Enabled rules are automatically injected into Chat, Leader, Helpers, and Agent prompts.",
         "rules_name": "Rule name",
@@ -413,7 +413,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "rules_imported": "Imported rule from file: {name}",
         "rules_pick_file": "Select rule file (.md, .txt)",
         # Extensions / Skills & Plugins dialog
-        "ext_title": "Skills, Plugins & Extensions — AI Chat",
+        "ext_title": "Skills, Plugins & Extensions — AI-with-API",
         "ext_header": "🧩  Skills, Plugins & Extensions Library",
         "ext_sub": (
             "Import from Gemini, Claude, OpenAI (Codex), Cursor, URLs, or sync directly with Antigravity on this PC."
@@ -427,7 +427,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "ext_add_url": "+ From URL (GitHub)",
         "ext_update_item": "↻ Update selected",
         "ext_push_ag": "↗ Push to Antigravity",
-        "ext_enabled": "Enabled (inject into AI Chat / Agent)",
+        "ext_enabled": "Enabled (inject into AI-with-API / Agent)",
         "ext_name": "Name",
         "ext_kind": "Kind",
         "ext_source": "Source",
@@ -471,7 +471,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "ext_bulk_activated": "Activated {n} visible item(s).",
         "ext_bulk_deactivated": "Deactivated {n} visible item(s).",
         # AI Accounts dialog
-        "acc_title": "AI Accounts (No API Needed) — AI Chat",
+        "acc_title": "AI Accounts (No API Needed) — AI-with-API",
         "acc_header": "🔑  Sign in to AI Accounts (no API key yet)",
         "acc_sub": (
             "Open official sign-in pages for major AI platforms in a clean standalone app window "

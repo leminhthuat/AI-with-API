@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Backend engine for AI Chat: multi-API profiles, Leader/Helper team, and Agent tools."""
+"""Backend engine for AI-with-API: multi-API profiles, Leader/Helper team, and Agent tools."""
 
 import json
 import os
@@ -12,7 +12,7 @@ import uuid
 
 
 def get_app_dir() -> str:
-    """Return persistent directory next to AIChat.exe when frozen, or script folder."""
+    """Return the data directory beside AI-with-API.exe when frozen, or the script folder."""
     data_dir = os.environ.get("AI_CHAT_DATA_DIR")
     if data_dir:
         return os.path.abspath(data_dir)

@@ -1,4 +1,21 @@
-# Hướng dẫn cài đặt và sử dụng / Installation and Usage Guide
+# AI-with-API — Hướng dẫn cài đặt và sử dụng / Installation and Usage Guide
+
+## Giới thiệu / About
+
+**Tiếng Việt:** AI-with-API là ứng dụng desktop chat AI và Coding Agent song ngữ, hỗ trợ nhiều dịch vụ tương thích OpenAI, đội ngũ Leader/Helper và Agent làm việc trong thư mục do bạn chọn.
+
+**English:** AI-with-API is a bilingual desktop AI chat and coding assistant. It supports OpenAI-compatible providers, parallel Leader/Helper workflows, and an Agent that can work in a folder you choose.
+
+## Tính năng chính / Key features
+
+- **Nhiều API / Multiple providers:** lưu và chuyển đổi giữa các API provider và model.
+- **Đội ngũ AI / AI team:** một Leader lập kế hoạch, các Helper xử lý tác vụ song song.
+- **Agent Mode:** đọc/tìm kiếm tệp; yêu cầu xác nhận trước các thao tác nhạy cảm như ghi/sửa file hoặc chạy lệnh.
+- **Rules và Skills/Plugins:** quản lý quy tắc, nhập và bật/tắt nội dung hỗ trợ.
+- **AI Accounts:** mở cổng đăng nhập dịch vụ AI và phát hiện Ollama/LM Studio cục bộ.
+- **Song ngữ / Bilingual UI:** chuyển giữa Tiếng Việt và English.
+
+Xem [README_VN.md](README_VN.md) hoặc [README_EN.md](README_EN.md) để đọc mô tả tính năng chi tiết.
 
 ## Tiếng Việt
 
@@ -6,8 +23,8 @@
 
 Mở [GitHub Releases](https://github.com/leminhthuat/AI-with-API/releases/latest) và tải file phù hợp với hệ điều hành:
 
-- Windows 10/11 64-bit: `AIchat.exe`
-- Ubuntu 64-bit (amd64): file `aichat_<phiên-bản>_amd64.deb`
+- Windows 10/11 64-bit: `AI-with-API.exe`
+- Ubuntu 64-bit (amd64): file `ai-with-api_<phiên-bản>_amd64.deb`
 
 Nếu trang Releases chưa có các file này, hãy thử lại sau khi dự án phát hành phiên bản mới.
 
@@ -17,12 +34,12 @@ Nếu trang Releases chưa có các file này, hãy thử lại sau khi dự án
 
 ### Cài đặt trên Windows
 
-1. Tải `AIchat.exe` từ GitHub Releases.
-2. Đặt file trong một thư mục bạn có quyền ghi, ví dụ `Documents\AIChat`.
-3. Nhấp đúp `AIchat.exe` để mở ứng dụng. Đây là bản portable, không cần cài Python hay chạy bộ cài riêng.
+1. Tải `AI-with-API.exe` từ GitHub Releases.
+2. Đặt file trong một thư mục bạn có quyền ghi, ví dụ `Documents\AI-with-API`.
+3. Nhấp đúp `AI-with-API.exe` để mở ứng dụng. Đây là bản portable, không cần cài Python hay chạy bộ cài riêng.
 4. Nếu Windows hiện cảnh báo bảo vệ, hãy kiểm tra file được tải từ GitHub Releases chính thức trước khi quyết định chạy.
 
-Để gỡ ứng dụng, đóng ứng dụng rồi xóa `AIchat.exe`. Cấu hình và dữ liệu mà ứng dụng lưu cạnh file thực thi sẽ không tự bị xóa.
+Để gỡ ứng dụng, đóng ứng dụng rồi xóa `AI-with-API.exe`. Cấu hình và dữ liệu mà ứng dụng lưu cạnh file thực thi sẽ không tự bị xóa.
 
 ### Cài đặt trên Ubuntu
 
@@ -30,15 +47,15 @@ Nếu trang Releases chưa có các file này, hãy thử lại sau khi dự án
 
 1. Tải file `.deb` amd64 từ GitHub Releases.
 2. Mở file bằng App Center/Software Install và chọn **Install**.
-3. Sau khi cài, mở **AI Chat** từ menu ứng dụng.
+3. Sau khi cài, mở **AI-with-API** từ menu ứng dụng.
 
 **Hoặc cài từ Terminal:** mở Terminal trong thư mục chứa file đã tải rồi chạy:
 
 ```bash
-sudo apt install ./aichat_<phiên-bản>_amd64.deb
+sudo apt install ./ai-with-api_<phiên-bản>_amd64.deb
 ```
 
-Gói sẽ cài các phụ thuộc Python và Tkinter. Ứng dụng khởi chạy `gui.py` và lưu dữ liệu mặc định trong `~/.local/share/aichat` (hoặc `$XDG_DATA_HOME/aichat` nếu đã đặt `XDG_DATA_HOME`).
+Gói sẽ cài các phụ thuộc Python và Tkinter. Ứng dụng khởi chạy `gui.py` và lưu dữ liệu mặc định trong `~/.local/share/aichat` (hoặc `$XDG_DATA_HOME/aichat` nếu đã đặt `XDG_DATA_HOME`). Để tương thích với bản cũ, tên gói hệ thống vẫn là `aichat`.
 
 Để gỡ cài đặt:
 
@@ -70,8 +87,8 @@ API key và cấu hình được lưu cục bộ trên máy. Không gửi API ke
 
 Open [GitHub Releases](https://github.com/leminhthuat/AI-with-API/releases/latest) and download the file for your operating system:
 
-- Windows 10/11 64-bit: `AIchat.exe`
-- Ubuntu 64-bit (amd64): `aichat_<version>_amd64.deb`
+- Windows 10/11 64-bit: `AI-with-API.exe`
+- Ubuntu 64-bit (amd64): `ai-with-api_<version>_amd64.deb`
 
 If these files are not listed on the Releases page yet, check again after a new version has been published.
 
@@ -81,12 +98,12 @@ The app is intended only for personal use, research, and education, and is not f
 
 ### Install on Windows
 
-1. Download `AIchat.exe` from GitHub Releases.
-2. Place it in a folder where you have write access, such as `Documents\AIChat`.
-3. Double-click `AIchat.exe` to launch the app. It is portable and does not require Python or a separate installer.
+1. Download `AI-with-API.exe` from GitHub Releases.
+2. Place it in a folder where you have write access, such as `Documents\AI-with-API`.
+3. Double-click `AI-with-API.exe` to launch the app. It is portable and does not require Python or a separate installer.
 4. If Windows displays a security warning, verify that the file came from the official GitHub Releases page before deciding whether to run it.
 
-To remove the app, close it and delete `AIchat.exe`. Configuration and data saved beside the executable are not automatically deleted.
+To remove the app, close it and delete `AI-with-API.exe`. Configuration and data saved beside the executable are not automatically deleted.
 
 ### Install on Ubuntu
 
@@ -94,15 +111,15 @@ To remove the app, close it and delete `AIchat.exe`. Configuration and data save
 
 1. Download the amd64 `.deb` file from GitHub Releases.
 2. Open it with App Center/Software Install and select **Install**.
-3. After installation, launch **AI Chat** from the applications menu.
+3. After installation, launch **AI-with-API** from the applications menu.
 
 **Or install from Terminal:** open a terminal in the download folder and run:
 
 ```bash
-sudo apt install ./aichat_<version>_amd64.deb
+sudo apt install ./ai-with-api_<version>_amd64.deb
 ```
 
-The package installs the required Python and Tkinter dependencies. It launches `gui.py` and stores app data in `~/.local/share/aichat` by default (or `$XDG_DATA_HOME/aichat` when `XDG_DATA_HOME` is set).
+The package installs the required Python and Tkinter dependencies. It launches `gui.py` and stores app data in `~/.local/share/aichat` by default (or `$XDG_DATA_HOME/aichat` when `XDG_DATA_HOME` is set). The system package identifier remains `aichat` for compatibility with existing installs.
 
 To uninstall:
 
