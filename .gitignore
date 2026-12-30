@@ -1,0 +1,14 @@
+.env
+providers.json
+team.json
+settings.json
+rules.json
+extensions.json
+accounts.json
+chats.json
+.attachments/
+__pycache__/
+build/
+dist/
+*.spec
+*.pyc

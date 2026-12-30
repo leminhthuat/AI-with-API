@@ -1,0 +1,89 @@
+AI-with-API Non-Commercial License 1.0
+Giấy phép phi thương mại AI-with-API 1.0
+
+Copyright (c) 2026 leminhthuat
+
+This is a custom, non-standard license. It is not an OSI-approved open-source
+license.
+
+1. Scope
+
+This license applies only to original AI-with-API application code and assets
+owned or controlled by the copyright holder. Third-party components and
+materials are excluded and remain under their own licenses. See
+THIRD_PARTY_NOTICES.md.
+
+2. Permission
+
+You are granted a worldwide, non-exclusive, royalty-free license to use, copy,
+modify, and redistribute the covered work, including modified versions, only
+for personal use, non-commercial research, and educational or study purposes.
+You must include this license and preserve applicable copyright notices with
+copies or distributions. Modified versions must remain subject to these same
+non-commercial terms.
+
+3. Commercial use is not permitted
+
+"Commercial use" means use primarily intended for or directed toward commercial
+advantage or monetary compensation. Examples include selling or sublicensing
+the work, providing paid access to it, bundling it into a commercial product or
+service, or using it to support a revenue-generating business activity.
+Commercial use requires prior written permission from the copyright holder.
+
+4. Other rights
+
+No trademark rights or patent license are granted by this license. All rights
+not expressly granted above are reserved.
+
+5. Disclaimer
+
+The covered work is provided "AS IS", without warranties or conditions of any
+kind, to the extent permitted by applicable law. The copyright holder is not
+liable for claims or damages arising from its use, to the extent permitted by
+applicable law.
+
+---
+
+## Bản tiếng Việt
+
+Đây là giấy phép tùy chỉnh, không phải giấy phép tiêu chuẩn được OSI phê
+chuẩn.
+
+### 1. Phạm vi
+
+Giấy phép này chỉ áp dụng cho mã nguồn và tài sản gốc của AI-with-API do chủ
+sở hữu bản quyền sở hữu hoặc có quyền cấp phép. Thành phần và tài liệu của bên
+thứ ba không thuộc giấy phép này và tiếp tục tuân theo giấy phép riêng. Xem
+THIRD_PARTY_NOTICES.md.
+
+### 2. Quyền được cấp
+
+Bạn được cấp quyền trên toàn thế giới, không độc quyền và miễn phí bản quyền
+để sử dụng, sao chép, sửa đổi và phân phối lại phần được cấp phép, kể cả bản
+đã sửa đổi, chỉ cho mục đích cá nhân, nghiên cứu phi thương mại và giáo dục
+hoặc học tập. Khi sao chép hoặc phân phối, phải giữ thông báo bản quyền áp
+dụng và kèm giấy phép này. Bản sửa đổi cũng phải tuân theo cùng điều kiện phi
+thương mại.
+
+### 3. Không cho phép sử dụng thương mại
+
+"Sử dụng thương mại" là việc sử dụng chủ yếu nhằm tạo lợi thế thương mại hoặc
+thu tiền. Ví dụ gồm bán hoặc cấp phép lại phần mềm, cung cấp quyền truy cập có
+thu phí, đóng gói vào sản phẩm/dịch vụ thương mại, hoặc dùng để hỗ trợ hoạt
+động kinh doanh tạo doanh thu. Muốn sử dụng thương mại phải được chủ sở hữu
+bản quyền chấp thuận trước bằng văn bản.
+
+### 4. Các quyền khác
+
+Giấy phép này không cấp quyền đối với nhãn hiệu hoặc bằng sáng chế. Mọi quyền
+không được nêu rõ ở trên đều được bảo lưu.
+
+### 5. Từ chối bảo đảm
+
+Trong phạm vi pháp luật cho phép, phần được cấp phép được cung cấp "NGUYÊN
+TRẠNG", không có bảo đảm hay điều kiện dưới bất kỳ hình thức nào. Trong phạm
+vi pháp luật cho phép, chủ sở hữu bản quyền không chịu trách nhiệm về khiếu
+nại hoặc thiệt hại phát sinh từ việc sử dụng.
+
+Nếu có khác biệt trong cách diễn đạt giữa hai ngôn ngữ, bản tiếng Anh được
+dùng để giải thích giấy phép.
