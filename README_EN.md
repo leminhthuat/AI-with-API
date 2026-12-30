@@ -15,7 +15,7 @@ chmod +x ai-with-api
 ./ai-with-api
 ```
 
-No Python installation is required for the standalone executable. A `.deb` package is also available for Ubuntu amd64. The app needs a graphical desktop and will not launch in a headless SSH/server terminal.
+No Python installation is required for the standalone executable. The app needs a graphical desktop and will not launch in a headless SSH/server terminal.
 
 ## Key Features
 

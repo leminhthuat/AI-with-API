@@ -24,7 +24,7 @@ Xem [README_VN.md](README_VN.md) hoặc [README_EN.md](README_EN.md) để đọ
 Mở [GitHub Releases](https://github.com/leminhthuat/AI-with-API/releases/latest) và tải file phù hợp với hệ điều hành:
 
 - Windows 10/11 64-bit: `AI-with-API.exe`
-- Linux/Ubuntu 64-bit (x86_64): file chạy độc lập `ai-with-api` hoặc gói cài đặt `.deb`
+- Linux/Ubuntu 64-bit (x86_64): file chạy độc lập `ai-with-api`
 
 File chạy độc lập yêu cầu Linux x86_64 có giao diện desktop. Tải file từ GitHub Releases, cấp quyền chạy bằng `chmod +x ai-with-api`, rồi chạy `./ai-with-api`.
 
@@ -55,24 +55,6 @@ chmod +x ai-with-api
 
 Ứng dụng cần môi trường desktop có giao diện đồ họa; không chạy được trong terminal SSH/headless.
 
-**Hoặc cài gói `.deb` amd64:**
-
-Mở file bằng App Center/Software Install, hoặc chạy lệnh sau trong thư mục tải về:
-
-```bash
-sudo apt install ./ai-with-api_<phiên-bản>_amd64.deb
-```
-
-Gói `.deb` cài các phụ thuộc Python và Tkinter, khởi chạy `gui.py` và lưu dữ liệu mặc định trong `~/.local/share/aichat` (hoặc `$XDG_DATA_HOME/aichat` nếu đã đặt `XDG_DATA_HOME`). Để tương thích với bản cũ, tên gói hệ thống vẫn là `aichat`.
-
-Để gỡ cài đặt:
-
-```bash
-sudo apt remove aichat
-```
-
-Dữ liệu cá nhân trong thư mục home không bị lệnh gỡ cài đặt xóa. Muốn xóa dữ liệu, hãy tự xóa thư mục `~/.local/share/aichat` sau khi sao lưu nếu cần.
-
 **Chạy trực tiếp từ mã nguồn (tùy chọn):**
 
 ```bash
@@ -96,7 +78,7 @@ API key và cấu hình được lưu cục bộ trên máy. Không gửi API ke
 Open [GitHub Releases](https://github.com/leminhthuat/AI-with-API/releases/latest) and download the file for your operating system:
 
 - Windows 10/11 64-bit: `AI-with-API.exe`
-- Linux/Ubuntu 64-bit (x86_64): standalone executable `ai-with-api` or the `.deb` package
+- Linux/Ubuntu 64-bit (x86_64): standalone executable `ai-with-api`
 
 The standalone executable requires a Linux x86_64 desktop environment. Download it from GitHub Releases, run `chmod +x ai-with-api`, then launch it with `./ai-with-api`.
 
@@ -126,24 +108,6 @@ chmod +x ai-with-api
 ```
 
 The app requires a graphical desktop environment and will not open in a headless SSH/server terminal.
-
-**Or install the amd64 `.deb` package:**
-
-Open the package with App Center/Software Install, or run this in the download folder:
-
-```bash
-sudo apt install ./ai-with-api_<version>_amd64.deb
-```
-
-The `.deb` package installs the required Python and Tkinter dependencies. It launches `gui.py` and stores app data in `~/.local/share/aichat` by default (or `$XDG_DATA_HOME/aichat` when `XDG_DATA_HOME` is set). The system package identifier remains `aichat` for compatibility with existing installs.
-
-To uninstall:
-
-```bash
-sudo apt remove aichat
-```
-
-Personal data in your home directory is not removed by the package uninstaller. To remove it, back up anything you need, then delete `~/.local/share/aichat` yourself.
 
 **Run directly from source (optional):**
 
