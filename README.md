@@ -1,6 +1,6 @@
 # AI Chat
 
-Ứng dụng chat AI & Coding Agent gọn nhẹ, giao diện tối hiện đại theo phong cách Antigravity, hỗ trợ song ngữ **Tiếng Việt / English**, tương thích mọi nền tảng OpenAI-compatible và không cần cài thêm thư viện ngoài.
+Ứng dụng chat AI & Coding Agent gọn nhẹ, giao diện tối hiện đại theo phong cách Antigravity, hỗ trợ song ngữ **Tiếng Việt / English**, tương thích mọi nền tảng OpenAI-compatible và có thể cài thêm thư viện ngoài.
 
 ## Tải và cài đặt
 
