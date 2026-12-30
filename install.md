@@ -1,0 +1,129 @@
+# Hướng dẫn cài đặt và sử dụng / Installation and Usage Guide
+
+## Tiếng Việt
+
+### Tải ứng dụng
+
+Mở [GitHub Releases](https://github.com/leminhthuat/AI-with-API/releases/latest) và tải file phù hợp với hệ điều hành:
+
+- Windows 10/11 64-bit: `AIchat.exe`
+- Ubuntu 64-bit (amd64): file `aichat_<phiên-bản>_amd64.deb`
+
+Nếu trang Releases chưa có các file này, hãy thử lại sau khi dự án phát hành phiên bản mới.
+
+### Mục đích sử dụng và giấy phép
+
+Ứng dụng chỉ dành cho mục đích cá nhân, nghiên cứu và học tập, không nhằm mục đích thương mại. Mã/tài sản gốc tuân theo [LICENSE](LICENSE); runtime và thành phần bên thứ ba tuân theo [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+### Cài đặt trên Windows
+
+1. Tải `AIchat.exe` từ GitHub Releases.
+2. Đặt file trong một thư mục bạn có quyền ghi, ví dụ `Documents\AIChat`.
+3. Nhấp đúp `AIchat.exe` để mở ứng dụng. Đây là bản portable, không cần cài Python hay chạy bộ cài riêng.
+4. Nếu Windows hiện cảnh báo bảo vệ, hãy kiểm tra file được tải từ GitHub Releases chính thức trước khi quyết định chạy.
+
+Để gỡ ứng dụng, đóng ứng dụng rồi xóa `AIchat.exe`. Cấu hình và dữ liệu mà ứng dụng lưu cạnh file thực thi sẽ không tự bị xóa.
+
+### Cài đặt trên Ubuntu
+
+**Cách dùng giao diện:**
+
+1. Tải file `.deb` amd64 từ GitHub Releases.
+2. Mở file bằng App Center/Software Install và chọn **Install**.
+3. Sau khi cài, mở **AI Chat** từ menu ứng dụng.
+
+**Hoặc cài từ Terminal:** mở Terminal trong thư mục chứa file đã tải rồi chạy:
+
+```bash
+sudo apt install ./aichat_<phiên-bản>_amd64.deb
+```
+
+Gói sẽ cài các phụ thuộc Python và Tkinter. Ứng dụng khởi chạy `gui.py` và lưu dữ liệu mặc định trong `~/.local/share/aichat` (hoặc `$XDG_DATA_HOME/aichat` nếu đã đặt `XDG_DATA_HOME`).
+
+Để gỡ cài đặt:
+
+```bash
+sudo apt remove aichat
+```
+
+Dữ liệu cá nhân trong thư mục home không bị lệnh gỡ cài đặt xóa. Muốn xóa dữ liệu, hãy tự xóa thư mục `~/.local/share/aichat` sau khi sao lưu nếu cần.
+
+**Chạy trực tiếp từ mã nguồn (tùy chọn):**
+
+```bash
+sudo apt install python3 python3-tk
+python3 gui.py
+```
+
+### Thiết lập và sử dụng
+
+1. Mở **⚙ Cài đặt** và thêm cấu hình dịch vụ API: tên, Base URL và API key. Ứng dụng hỗ trợ các dịch vụ tương thích OpenAI; có thể dùng Ollama hoặc LM Studio đang chạy trên máy.
+2. Lưu cấu hình, sau đó chọn API và model trên thanh công cụ. Dùng nút tải model nếu cần lấy danh sách model từ dịch vụ.
+3. Nhập câu hỏi vào khung chat và gửi.
+4. Dùng nút **🌐 VI / EN** trên thanh công cụ để đổi ngôn ngữ giao diện.
+
+API key và cấu hình được lưu cục bộ trên máy. Không gửi API key cho người khác và chỉ tải ứng dụng từ nguồn phát hành tin cậy.
+
+## English
+
+### Download
+
+Open [GitHub Releases](https://github.com/leminhthuat/AI-with-API/releases/latest) and download the file for your operating system:
+
+- Windows 10/11 64-bit: `AIchat.exe`
+- Ubuntu 64-bit (amd64): `aichat_<version>_amd64.deb`
+
+If these files are not listed on the Releases page yet, check again after a new version has been published.
+
+### Intended use and license
+
+The app is intended only for personal use, research, and education, and is not for commercial use. Original app code/assets are covered by [LICENSE](LICENSE); third-party runtimes and components are covered by [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+### Install on Windows
+
+1. Download `AIchat.exe` from GitHub Releases.
+2. Place it in a folder where you have write access, such as `Documents\AIChat`.
+3. Double-click `AIchat.exe` to launch the app. It is portable and does not require Python or a separate installer.
+4. If Windows displays a security warning, verify that the file came from the official GitHub Releases page before deciding whether to run it.
+
+To remove the app, close it and delete `AIchat.exe`. Configuration and data saved beside the executable are not automatically deleted.
+
+### Install on Ubuntu
+
+**Using the graphical installer:**
+
+1. Download the amd64 `.deb` file from GitHub Releases.
+2. Open it with App Center/Software Install and select **Install**.
+3. After installation, launch **AI Chat** from the applications menu.
+
+**Or install from Terminal:** open a terminal in the download folder and run:
+
+```bash
+sudo apt install ./aichat_<version>_amd64.deb
+```
+
+The package installs the required Python and Tkinter dependencies. It launches `gui.py` and stores app data in `~/.local/share/aichat` by default (or `$XDG_DATA_HOME/aichat` when `XDG_DATA_HOME` is set).
+
+To uninstall:
+
+```bash
+sudo apt remove aichat
+```
+
+Personal data in your home directory is not removed by the package uninstaller. To remove it, back up anything you need, then delete `~/.local/share/aichat` yourself.
+
+**Run directly from source (optional):**
+
+```bash
+sudo apt install python3 python3-tk
+python3 gui.py
+```
+
+### Configure and use
+
+1. Open **⚙ Settings** and add an API provider: name, Base URL, and API key. The app supports OpenAI-compatible services; you can also use a running local Ollama or LM Studio server.
+2. Save the provider, then select the API and model from the toolbar. Use the model-fetch button if you need to retrieve the provider's model list.
+3. Enter a prompt in the chat box and send it.
+4. Use **🌐 VI / EN** in the toolbar to switch the interface language.
+
+API keys and configuration are stored locally on your computer. Do not share your API key, and download the app only from a trusted release source.

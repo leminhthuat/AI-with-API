@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=AI Chat
+Comment=AI chat and coding assistant
+Exec=/usr/bin/aichat
+Terminal=false
+Categories=Utility;Network;
+StartupNotify=true
