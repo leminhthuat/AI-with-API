@@ -24,9 +24,9 @@ Xem [README_VN.md](README_VN.md) hoặc [README_EN.md](README_EN.md) để đọ
 Mở [GitHub Releases](https://github.com/leminhthuat/AI-with-API/releases/latest) và tải file phù hợp với hệ điều hành:
 
 - Windows 10/11 64-bit: `AI-with-API.exe`
-- Ubuntu 64-bit (amd64): file `ai-with-api_<phiên-bản>_amd64.deb`
+- Linux/Ubuntu 64-bit (x86_64): file chạy độc lập `ai-with-api` hoặc gói cài đặt `.deb`
 
-Nếu trang Releases chưa có các file này, hãy thử lại sau khi dự án phát hành phiên bản mới.
+File chạy độc lập yêu cầu Linux x86_64 có giao diện desktop. Tải file từ GitHub Releases, cấp quyền chạy bằng `chmod +x ai-with-api`, rồi chạy `./ai-with-api`.
 
 ### Mục đích sử dụng và giấy phép
 
@@ -43,19 +43,27 @@ Nếu trang Releases chưa có các file này, hãy thử lại sau khi dự án
 
 ### Cài đặt trên Ubuntu
 
-**Cách dùng giao diện:**
+**Chạy file độc lập (không cần cài Python):**
 
-1. Tải file `.deb` amd64 từ GitHub Releases.
-2. Mở file bằng App Center/Software Install và chọn **Install**.
-3. Sau khi cài, mở **AI-with-API** từ menu ứng dụng.
+1. Tải file `ai-with-api` từ [GitHub Releases](https://github.com/leminhthuat/AI-with-API/releases/latest).
+2. Mở Terminal trong thư mục tải về và chạy:
 
-**Hoặc cài từ Terminal:** mở Terminal trong thư mục chứa file đã tải rồi chạy:
+```bash
+chmod +x ai-with-api
+./ai-with-api
+```
+
+Ứng dụng cần môi trường desktop có giao diện đồ họa; không chạy được trong terminal SSH/headless.
+
+**Hoặc cài gói `.deb` amd64:**
+
+Mở file bằng App Center/Software Install, hoặc chạy lệnh sau trong thư mục tải về:
 
 ```bash
 sudo apt install ./ai-with-api_<phiên-bản>_amd64.deb
 ```
 
-Gói sẽ cài các phụ thuộc Python và Tkinter. Ứng dụng khởi chạy `gui.py` và lưu dữ liệu mặc định trong `~/.local/share/aichat` (hoặc `$XDG_DATA_HOME/aichat` nếu đã đặt `XDG_DATA_HOME`). Để tương thích với bản cũ, tên gói hệ thống vẫn là `aichat`.
+Gói `.deb` cài các phụ thuộc Python và Tkinter, khởi chạy `gui.py` và lưu dữ liệu mặc định trong `~/.local/share/aichat` (hoặc `$XDG_DATA_HOME/aichat` nếu đã đặt `XDG_DATA_HOME`). Để tương thích với bản cũ, tên gói hệ thống vẫn là `aichat`.
 
 Để gỡ cài đặt:
 
@@ -88,9 +96,9 @@ API key và cấu hình được lưu cục bộ trên máy. Không gửi API ke
 Open [GitHub Releases](https://github.com/leminhthuat/AI-with-API/releases/latest) and download the file for your operating system:
 
 - Windows 10/11 64-bit: `AI-with-API.exe`
-- Ubuntu 64-bit (amd64): `ai-with-api_<version>_amd64.deb`
+- Linux/Ubuntu 64-bit (x86_64): standalone executable `ai-with-api` or the `.deb` package
 
-If these files are not listed on the Releases page yet, check again after a new version has been published.
+The standalone executable requires a Linux x86_64 desktop environment. Download it from GitHub Releases, run `chmod +x ai-with-api`, then launch it with `./ai-with-api`.
 
 ### Intended use and license
 
@@ -107,19 +115,27 @@ To remove the app, close it and delete `AI-with-API.exe`. Configuration and data
 
 ### Install on Ubuntu
 
-**Using the graphical installer:**
+**Run the standalone executable (no Python installation required):**
 
-1. Download the amd64 `.deb` file from GitHub Releases.
-2. Open it with App Center/Software Install and select **Install**.
-3. After installation, launch **AI-with-API** from the applications menu.
+1. Download `ai-with-api` from [GitHub Releases](https://github.com/leminhthuat/AI-with-API/releases/latest).
+2. Open a terminal in the download folder and run:
 
-**Or install from Terminal:** open a terminal in the download folder and run:
+```bash
+chmod +x ai-with-api
+./ai-with-api
+```
+
+The app requires a graphical desktop environment and will not open in a headless SSH/server terminal.
+
+**Or install the amd64 `.deb` package:**
+
+Open the package with App Center/Software Install, or run this in the download folder:
 
 ```bash
 sudo apt install ./ai-with-api_<version>_amd64.deb
 ```
 
-The package installs the required Python and Tkinter dependencies. It launches `gui.py` and stores app data in `~/.local/share/aichat` by default (or `$XDG_DATA_HOME/aichat` when `XDG_DATA_HOME` is set). The system package identifier remains `aichat` for compatibility with existing installs.
+The `.deb` package installs the required Python and Tkinter dependencies. It launches `gui.py` and stores app data in `~/.local/share/aichat` by default (or `$XDG_DATA_HOME/aichat` when `XDG_DATA_HOME` is set). The system package identifier remains `aichat` for compatibility with existing installs.
 
 To uninstall:
 

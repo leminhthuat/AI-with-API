@@ -6,6 +6,17 @@ A lightweight AI chat & Coding Agent desktop app featuring a modern Antigravity-
 
 Double-click `dist\AI with API.exe` (standalone executable) or `AIChat.bat`.
 
+## Quick Start (Linux)
+
+For Ubuntu/Linux x86_64 with a graphical desktop, download the `ai-with-api` standalone executable from [GitHub Releases](https://github.com/leminhthuat/AI-with-API/releases/latest), then run:
+
+```bash
+chmod +x ai-with-api
+./ai-with-api
+```
+
+No Python installation is required for the standalone executable. A `.deb` package is also available for Ubuntu amd64. The app needs a graphical desktop and will not launch in a headless SSH/server terminal.
+
 ## Key Features
 
 1. **Language Switcher (`🌐 EN / VI`):**

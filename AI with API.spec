@@ -1,5 +1,7 @@
 # -*- mode: python ; coding: utf-8 -*-
 
+import sys
+
 
 a = Analysis(
     ['gui.py'],
@@ -22,7 +24,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='AI with API',
+    name='AI-with-API' if sys.platform == 'win32' else 'ai-with-api',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
