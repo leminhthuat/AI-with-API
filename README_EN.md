@@ -1,6 +1,6 @@
 # AI-with-API
 
-A lightweight AI chat & Coding Agent desktop app featuring a modern Antigravity-inspired dark UI, **Vietnamese / English** bilingual switching, full compatibility with any OpenAI-compatible API, and zero external dependencies.
+A lightweight AI chat & Coding Agent desktop app featuring a modern Antigravity-inspired dark UI, **Vietnamese / English** bilingual switching, full compatibility with any OpenAI-compatible API, and support for installing additional libraries.
 
 ## Download and Install
 

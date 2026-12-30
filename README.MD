@@ -2,9 +2,9 @@
 
 ## Giới thiệu / About
 
-**Tiếng Việt:** AI-with-API là ứng dụng desktop chat AI và Coding Agent song ngữ, hỗ trợ nhiều dịch vụ tương thích OpenAI, đội ngũ Leader/Helper và Agent làm việc trong thư mục do bạn chọn.
+**Tiếng Việt:** AI-with-API là ứng dụng desktop chat AI và Coding Agent song ngữ, hỗ trợ nhiều dịch vụ tương thích OpenAI, đội ngũ Leader/Helper, cài thêm thư viện ngoài và Agent làm việc trong thư mục do bạn chọn.
 
-**English:** AI-with-API is a bilingual desktop AI chat and coding assistant. It supports OpenAI-compatible providers, parallel Leader/Helper workflows, and an Agent that can work in a folder you choose.
+**English:** AI-with-API is a bilingual desktop AI chat and coding assistant. It supports OpenAI-compatible providers, optional third-party libraries, parallel Leader/Helper workflows, and an Agent that can work in a folder you choose.
 
 ## Tính năng chính / Key features
 
