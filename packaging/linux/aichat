@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+
+DATA_ROOT="${XDG_DATA_HOME:-$HOME/.local/share}"
+DATA_DIR="$DATA_ROOT/aichat"
+mkdir -p "$DATA_DIR"
+export AI_CHAT_DATA_DIR="$DATA_DIR"
+
+exec /usr/bin/python3 /opt/aichat/gui.py "$@"
